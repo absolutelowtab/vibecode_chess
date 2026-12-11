@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шахматы — Chess.com CDN</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+
+</head>
+
+<body>
+    <div class="app">
+        <header>
+            <div class="status" id="status">Ход белых</div>
+        </header>
+
+        <div class="board-wrap">
+            <div class="board" id="board" aria-label="Шахматная доска"></div>
+        </div>
+
+        <div class="controls">
+            <button class="primary" id="resetBtn">Новая партия</button>
+            <button id="flipBtn">Перевернуть доску</button>
+        </div>
+
+        <p class="hint">
+            Кликните по фигуре, затем по целевой клетке. Ходы проверяются через
+            библиотеку <code>chess.js</code>
+        </p>
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
